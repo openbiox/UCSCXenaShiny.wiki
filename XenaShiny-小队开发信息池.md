@@ -12,9 +12,16 @@
 - shinydashboard
 - shinyjs
 - shinyBS
+- [shinyWidgets](https://dreamrs.github.io/shinyWidgets/)
 - DT
 - plotly
 - echarts4r
+- [g2r](https://github.com/JohnCoene/g2r)
+- [waiter](https://github.com/JohnCoene/waiter)
+
+## 测试
+
+[shinytest](https://github.com/rstudio/shinytest)
 
 ## Shiny开发学习资源
 
